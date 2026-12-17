@@ -3,7 +3,7 @@
   "latest_version_code": 8,
   "level": "info",
   "title": "Pembaruan Kasir Ceria 1.0.3",
-  "message": "Versi 1.0.3 memperbaiki cetak nota dan menambah fitur potong logo. Silakan perbarui lewat tautan uji coba: https://play.google.com/apps/internaltest/4699500768443054215 (gunakan akun Google yang terdaftar sebagai tester). Data Anda tetap aman di HP.",
+  "message": "Versi 1.0.3 memperbaiki cetak nota dan menambah fitur potong logo. Silakan perbarui lewat Google Play: https://play.google.com/store/apps/details?id=id.asdev.kasirceria. Data Anda tetap aman di HP.",
   "changes_title": "Yang baru",
   "changes": ["Perbaikan cetak nota", "Potong (crop) logo saat upload"],
   "_cara_pakai": [
