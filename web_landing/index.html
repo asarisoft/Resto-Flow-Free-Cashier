@@ -57,26 +57,13 @@ nav .links{display:flex;gap:22px;align-items:center}
 nav .links a{color:var(--sub);text-decoration:none;font-weight:500}
 nav .links a.btn{color:#fff;height:44px;padding:0 18px}
 @media (max-width:720px){nav .links a:not(.btn){display:none}}
-/* badge & efek ketik ASDEV.id */
-nav .links a.by{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:0 2px 8px var(--sh);font-size:.85rem;color:var(--fg)}
-nav .links a.by:hover{color:var(--accent)}
-.by i{width:8px;height:8px;border-radius:50%;background:#16a34a}
 .typer{display:inline-block;min-height:1.3em;text-decoration:none}
-@media (max-width:720px){nav .links a.by{display:none}}
-@media (prefers-reduced-motion:no-preference){.by i{animation:pulse 1.6s infinite}.tw::after{content:"|";margin-left:2px;animation:blink 1s steps(1) infinite}}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,163,74,.5)}100%{box-shadow:0 0 0 8px rgba(22,163,74,0)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:no-preference){.tw::after{content:"|";margin-left:2px;animation:blink 1s steps(1) infinite}}
 @keyframes blink{50%{opacity:0}}
 /* scroll GSAP */
 .progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;z-index:50;pointer-events:none}
 .head h2 .w{display:inline-block}
-/* tombol melayang ASDEV */
-.fab{position:fixed;right:16px;bottom:16px;z-index:40;padding:12px 18px;border-radius:999px;background:linear-gradient(135deg,#FF5A1F,#FF9A3C);color:#fff;font:600 .9rem var(--body);text-decoration:none;box-shadow:0 10px 30px rgba(255,90,31,.4),inset 0 0 0 1px rgba(255,255,255,.25);opacity:0;visibility:hidden;transform:translateY(16px)}
-.fab.on{opacity:1;visibility:visible;transform:none}
-.fab.on:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(255,90,31,.35)}
-.fab:focus-visible{outline:3px solid #FF9A3C;outline-offset:3px}
-@media (prefers-reduced-motion:no-preference){.fab{transition:opacity .3s,transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s,box-shadow .2s}.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;animation:wapulse 2.4s ease-out infinite;pointer-events:none}}
-@keyframes wapulse{0%{box-shadow:0 0 0 0 rgba(255,90,31,.55)}70%,100%{box-shadow:0 0 0 16px rgba(255,90,31,0)}}
-@media (max-width:540px){.fab .l{display:none}}
 .steps{position:relative}
 .steps::before{content:"";position:absolute;left:0;right:0;top:-14px;height:3px;border-radius:3px;background:var(--accent);transform:scaleX(var(--p,1));transform-origin:left}
 /* hero */
@@ -188,7 +175,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 
 <header class="hero" id="top" role="banner">
     <div>
-      <span class="eyebrow typer" aria-label="Aplikasi kasir untuk UMKM, dibuat oleh ASDEV.id"><span class="tw" aria-hidden="true">Aplikasi kasir untuk UMKM</span></span>
+      <span class="eyebrow typer"><span class="sr">Aplikasi kasir untuk UMKM, dibuat oleh ASDEV.id</span><span class="tw" aria-hidden="true">Aplikasi kasir untuk UMKM</span></span>
       <h1 style="margin-top:12px">Aplikasi kasir <em>gratis</em> untuk warung &amp; cafe</h1>
       <p class="sub">Catat penjualan, cetak struk, dan lihat untung harian. Tetap jalan tanpa internet, data aman di HP Anda.</p>
       <div class="cta">
@@ -340,15 +327,6 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Tombol melayang: tampil di luar hero, CTA akhir, dan footer.
-  var fab=document.querySelector('.fab');
-  if(fab&&'IntersectionObserver' in window){
-    var vis=new Set(), io=new IntersectionObserver(function(es){
-      es.forEach(function(e){ e.isIntersecting?vis.add(e.target):vis.delete(e.target); });
-      fab.classList.toggle('on',!vis.size);
-    });
-    document.querySelectorAll('.hero, .final, footer').forEach(function(el){ io.observe(el); });
-  }
 
   // Efek ketik eyebrow -> ASDEV.id.
   var tw=document.querySelector('.tw');
