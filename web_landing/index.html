@@ -14,8 +14,8 @@
 <link rel="canonical" href="https://kasirceria.asdev.id/">
 <meta property="og:type" content="website"><meta property="og:title" content="Kasir Ceria: Aplikasi Kasir Gratis &amp; Offline untuk UMKM"><meta property="og:description" content="Kasir gratis untuk warung &amp; cafe. Bisa offline, data aman di HP."><meta property="og:url" content="https://kasirceria.asdev.id/"><meta property="og:image" content="https://kasirceria.asdev.id/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Maskot Kasir Ceria di meja kasir"><meta property="og:locale" content="id_ID"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://asdev.id/#org","name":"ASDEV.id","url":"https://asdev.id","sameAs":["https://instagram.com/ngodingdarirumah","https://tiktok.com/@ngodingdarirumah"]},
-{"@type":"SoftwareApplication","@id":"https://kasirceria.asdev.id/#app","name":"Kasir Ceria","description":"Aplikasi kasir (POS) gratis dan offline untuk UMKM: warung, cafe, resto kecil, dan toko kelontong.","applicationCategory":"BusinessApplication","operatingSystem":"Android","inLanguage":"id","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"},"publisher":{"@id":"https://asdev.id/#org"},"downloadUrl":"https://play.google.com/store/apps/details?id=id.asdev.kasirceria","featureList":["Kasir dengan pencarian dan kategori produk","Cetak struk printer thermal Bluetooth 58 mm dan 80 mm","Laporan omzet, laba kotor, laba bersih","Pencatatan pengeluaran dan shift kas","Akun Owner dan Kasir","Backup dan pindah HP","Bekerja tanpa internet"]},
+{"@type":"Organization","@id":"https://kasirceria.asdev.id/#org","name":"ASDEV.id","sameAs":["https://instagram.com/ngodingdarirumah","https://tiktok.com/@ngodingdarirumah"]},
+{"@type":"SoftwareApplication","@id":"https://kasirceria.asdev.id/#app","name":"Kasir Ceria","description":"Aplikasi kasir (POS) gratis dan offline untuk UMKM: warung, cafe, resto kecil, dan toko kelontong.","applicationCategory":"BusinessApplication","operatingSystem":"Android","inLanguage":"id","offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"},"publisher":{"@id":"https://kasirceria.asdev.id/#org"},"downloadUrl":"https://play.google.com/store/apps/details?id=id.asdev.kasirceria","featureList":["Kasir dengan pencarian dan kategori produk","Cetak struk printer thermal Bluetooth 58 mm dan 80 mm","Laporan omzet, laba kotor, laba bersih","Pencatatan pengeluaran dan shift kas","Akun Owner dan Kasir","Backup dan pindah HP","Bekerja tanpa internet"]},
 {"@type":"HowTo","name":"Cara mulai pakai Kasir Ceria","step":[{"@type":"HowToStep","name":"Install gratis","text":"Unduh Kasir Ceria dari Google Play."},{"@type":"HowToStep","name":"Buat akun Owner","text":"Isi nama pengguna, password, dan profil toko. Akun tersimpan di HP."},{"@type":"HowToStep","name":"Isi menu dan mulai jualan","text":"Tambah produk dan kategori, lalu catat penjualan pertama."}]},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Apakah Kasir Ceria benar gratis?","acceptedAnswer":{"@type":"Answer","text":"Ya. Semua fitur Kasir Ceria bisa dipakai tanpa biaya dan tanpa iklan."}},
@@ -59,9 +59,9 @@ nav .links a.btn{color:#fff;height:44px;padding:0 18px}
 @media (max-width:720px){nav .links a:not(.btn){display:none}}
 /* badge & efek ketik ASDEV.id */
 nav .links a.by{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:0 2px 8px var(--sh);font-size:.85rem;color:var(--fg)}
-nav .links a.by:hover,a.typer:hover{color:var(--accent)}
+nav .links a.by:hover{color:var(--accent)}
 .by i{width:8px;height:8px;border-radius:50%;background:#16a34a}
-a.typer{display:inline-block;min-height:1.3em;text-decoration:none}
+.typer{display:inline-block;min-height:1.3em;text-decoration:none}
 @media (max-width:720px){nav .links a.by{display:none}}
 @media (prefers-reduced-motion:no-preference){.by i{animation:pulse 1.6s infinite}.tw::after{content:"|";margin-left:2px;animation:blink 1s steps(1) infinite}}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,163,74,.5)}100%{box-shadow:0 0 0 8px rgba(22,163,74,0)}}
@@ -177,19 +177,18 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
-<a class="fab" href="https://asdev.id" rel="noopener"><span class="l">Butuh aplikasi custom? </span>Hubungi ASDEV ↗</a>
 
 
 <div class="wrap">
   <nav>
     <a class="brand" href="#top"><img loading="lazy" decoding="async" src="img/app_logo.webp" alt="" width="40" height="40">Kasir Ceria</a>
-    <div class="links"><a href="#fitur">Fitur</a><a href="#faq">FAQ</a><a class="by" href="https://asdev.id" rel="noopener"><i aria-hidden="true"></i>by ASDEV.id ↗</a><a class="btn js-play" href="#unduh">Unduh gratis</a></div>
+    <div class="links"><a href="#fitur">Fitur</a><a href="#faq">FAQ</a><a class="btn js-play" href="#unduh">Unduh gratis</a></div>
   </nav>
 
 
 <header class="hero" id="top" role="banner">
     <div>
-      <a class="eyebrow typer" href="https://asdev.id" rel="noopener" aria-label="Aplikasi kasir untuk UMKM, dibuat oleh ASDEV.id"><span class="tw" aria-hidden="true">Aplikasi kasir untuk UMKM</span></a>
+      <span class="eyebrow typer" aria-label="Aplikasi kasir untuk UMKM, dibuat oleh ASDEV.id"><span class="tw" aria-hidden="true">Aplikasi kasir untuk UMKM</span></span>
       <h1 style="margin-top:12px">Aplikasi kasir <em>gratis</em> untuk warung &amp; cafe</h1>
       <p class="sub">Catat penjualan, cetak struk, dan lihat untung harian. Tetap jalan tanpa internet, data aman di HP Anda.</p>
       <div class="cta">
@@ -210,7 +209,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   <div class="wrap">
     <div class="clay tldr">
       <h2 style="font-size:1.4rem">Apa itu Kasir Ceria?</h2>
-      <p><strong>Kasir Ceria adalah aplikasi kasir (POS) gratis untuk Android yang bekerja tanpa internet.</strong> Cocok untuk warung, kedai kopi, resto kecil, dan toko kelontong. Dibuat oleh <a href="https://asdev.id">ASDEV.id</a>.</p>
+      <p><strong>Kasir Ceria adalah aplikasi kasir (POS) gratis untuk Android yang bekerja tanpa internet.</strong> Cocok untuk warung, kedai kopi, resto kecil, dan toko kelontong. Dibuat oleh ASDEV.id.</p>
       <dl class="facts">
         <div><dt>Harga</dt><dd>Rp 0, tanpa iklan</dd></div>
         <div><dt>Internet</dt><dd>Tidak wajib</dd></div>
@@ -312,7 +311,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap row">
-    <div>© 2026 Kasir Ceria oleh <a href="https://asdev.id">ASDEV.id</a> · <span>web dev</span></div>
+    <div>© 2026 Kasir Ceria oleh ASDEV.id · <span>web dev</span></div>
     <div class="links"><a href="/privasi">Kebijakan Privasi</a><a href="https://instagram.com/ngodingdarirumah">Instagram</a><a href="https://tiktok.com/@ngodingdarirumah">TikTok</a><a href="/dukung">Dukung Developer</a></div>
   </div>
 </footer>
