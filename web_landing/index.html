@@ -161,6 +161,23 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 @media (max-width:860px){.story{grid-template-columns:1fr}.story-phone{order:-1}.story-phone .phone{width:180px}}
 @media (prefers-reduced-motion:no-preference){.stage .phone{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.stage:hover .phone{transform:rotate(-3deg) translateY(-6px)}}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1130812866674095');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1130812866674095&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
@@ -310,6 +327,9 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 (function(){
   // Ganti gambar HP dengan fade singkat.
   function swap(img,src){ if(!img||img.getAttribute('src')===src) return; img.style.opacity=0; setTimeout(function(){img.src=src; img.style.opacity=1;},180); }
+
+  // Meta Pixel: klik tombol Google Play dihitung sebagai Lead.
+  document.querySelectorAll('a[href*="play.google.com"]').forEach(function(a){ a.addEventListener('click',function(){ fbq('track','Lead'); }); });
 
   // Fitur: klik/enter kartu -> ganti preview.
   var feats=document.querySelectorAll('.feat'), fImg=document.getElementById('featImg');
